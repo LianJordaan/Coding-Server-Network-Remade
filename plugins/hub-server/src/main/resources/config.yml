@@ -1,0 +1,5 @@
+backendBaseUrl: http://localhost:8080
+proxyChannel: dynamiccodingservers:main
+plotTemplate: default
+joinPollTicks: 20
+joinPollAttempts: 30

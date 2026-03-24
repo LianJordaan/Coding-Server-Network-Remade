@@ -1,0 +1,19 @@
+name: DynamicCodingHub
+main: com.dynamiccodingservers.hub.DynamicCodingHubPlugin
+version: 0.1.0
+api-version: '1.21'
+authors: [GitHubCopilot]
+commands:
+  plots:
+    description: Open your plot menu
+  plotcreate:
+    description: Create a new plot
+  plotdelete:
+    description: Delete a plot
+  plotmode:
+    description: Set the mode for a plot
+  plotwhitelist:
+    description: Toggle plot whitelist
+permissions:
+  dynamiccodinghub.use:
+    default: true

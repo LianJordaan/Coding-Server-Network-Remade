@@ -1,0 +1,9 @@
+{
+  "id": "dynamiccodingvelocity",
+  "name": "DynamicCodingVelocity",
+  "version": "0.1.0",
+  "main": "com.dynamiccodingservers.velocity.DynamicCodingVelocityPlugin",
+  "authors": [
+    "GitHubCopilot"
+  ]
+}

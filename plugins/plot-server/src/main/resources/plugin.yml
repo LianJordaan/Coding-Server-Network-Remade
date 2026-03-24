@@ -1,0 +1,13 @@
+name: DynamicCodingPlot
+main: com.dynamiccodingservers.plot.DynamicCodingPlotPlugin
+version: 0.1.0
+api-version: '1.21'
+authors: [GitHubCopilot]
+commands:
+  plotdevswap:
+    description: Swap between play and coding worlds in dev mode
+  plotinfo:
+    description: Show current plot state
+permissions:
+  dynamiccodingplot.use:
+    default: true

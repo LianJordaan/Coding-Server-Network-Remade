@@ -1,0 +1,10 @@
+# Dynamic Coding Servers - Velocity plugin
+# Copy to your Velocity plugin data folder as:
+# plugins/dynamiccodingvelocity/config.properties
+
+# REQUIRED CHANGES
+backendBaseUrl=http://localhost:8080
+hubServerName=hub
+
+# OPTIONAL CHANGES
+proxyChannel=dynamiccodingservers:main

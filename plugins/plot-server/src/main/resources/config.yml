@@ -1,0 +1,6 @@
+backendBaseUrl: http://localhost:8080
+plotId: unset
+codingWorldName: coding
+playWorldName: play
+activityReportTicks: 200
+modeRefreshTicks: 100

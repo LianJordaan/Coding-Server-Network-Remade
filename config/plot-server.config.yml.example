@@ -1,0 +1,13 @@
+# Dynamic Coding Servers - Plot plugin
+# The node agent usually writes this file automatically per plot.
+# This file shows the expected structure.
+
+# REQUIRED CHANGES
+backendBaseUrl: http://localhost:8080
+plotId: replace-me-per-plot
+
+# OPTIONAL CHANGES
+codingWorldName: coding
+playWorldName: play
+activityReportTicks: 200
+modeRefreshTicks: 100

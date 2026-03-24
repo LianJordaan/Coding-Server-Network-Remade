@@ -1,0 +1,11 @@
+# Dynamic Coding Servers - Hub plugin
+# Copy to your Hub server as: plugins/DynamicCodingHub/config.yml
+
+# REQUIRED CHANGES
+backendBaseUrl: http://localhost:8080
+
+# OPTIONAL CHANGES
+proxyChannel: dynamiccodingservers:main
+plotTemplate: default
+joinPollTicks: 20
+joinPollAttempts: 30
